@@ -1,0 +1,14 @@
+{
+  "label":"Contoh Kedai Makan",
+  "menu":[
+    {
+      "name":"Burger Daging",
+      "price":4
+    },
+    {
+      "name":"Burger Ayam",
+      "price":4
+    }
+  ]
+
+}
